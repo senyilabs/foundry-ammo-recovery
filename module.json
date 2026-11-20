@@ -1,0 +1,43 @@
+{
+  "id": "ammo-recovery",
+  "title": "Ammo Recovery",
+  "description": "Tracks spent ammunition and thrown weapons during combat and lets characters pick up what can be recovered when it ends.",
+  "version": "0.1.0",
+  "authors": [
+    {
+      "name": "Senyi Labs",
+      "url": "https://senyilabs.com"
+    }
+  ],
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14"
+  },
+  "esmodules": [
+    "scripts/main.js"
+  ],
+  "languages": [
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/en.json"
+    }
+  ],
+  "url": "https://github.com/senyilabs/foundry-ammo-recovery",
+  "bugs": "https://github.com/senyilabs/foundry-ammo-recovery/issues",
+  "license": "LICENSE",
+  "readme": "README.md",
+  "manifest": "https://github.com/senyilabs/foundry-ammo-recovery/releases/latest/download/module.json",
+  "download": "https://github.com/senyilabs/foundry-ammo-recovery/releases/download/v0.1.0/module.zip",
+  "relationships": {
+    "systems": [
+      {
+        "id": "dnd5e",
+        "type": "system",
+        "compatibility": {
+          "minimum": "5.0.0"
+        }
+      }
+    ]
+  }
+}

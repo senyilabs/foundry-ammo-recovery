@@ -1,0 +1,17 @@
+{
+  "AMMOREC.Card.Text": "{name} can search the area for spent ammunition.",
+  "AMMOREC.Card.Line": "{item}: {shots} used, {back} can be recovered",
+  "AMMOREC.Card.Button": "Recover",
+  "AMMOREC.PickedUp": "{name} recovered {items}.",
+  "AMMOREC.Already": "{name} has already recovered them.",
+  "AMMOREC.Settings.Share.Name": "Recoverable share (%)",
+  "AMMOREC.Settings.Share.Hint": "Percentage of spent ammunition that can be recovered, rounded down. The rules say half (50).",
+  "AMMOREC.Settings.MissesOnly.Name": "Only misses can be recovered",
+  "AMMOREC.Settings.MissesOnly.Hint": "Shots that hit are lost. A shot with no single target counts as a miss.",
+  "AMMOREC.Settings.Thrown.Name": "Thrown weapons always come back",
+  "AMMOREC.Settings.Thrown.Hint": "Daggers, javelins and other thrown weapons can all be picked up. When off, they use the same recoverable share as ammunition.",
+  "AMMOREC.Settings.Auto.Name": "Recover automatically",
+  "AMMOREC.Settings.Auto.Hint": "Return recoverable items to inventories as soon as combat ends, instead of posting a chat card with a button.",
+  "AMMOREC.Settings.Npcs.Name": "Include NPCs",
+  "AMMOREC.Settings.Npcs.Hint": "Also track ammunition for characters that no player owns."
+}
